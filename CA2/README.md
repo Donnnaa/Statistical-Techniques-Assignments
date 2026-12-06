@@ -89,16 +89,16 @@ Sex and Survival showed a significant association.
 Fare distribution contained substantial outliers.
 Age and Fare showed a statistically significant but weak relationship.
 📂 Repository Structure
-Titanic-Analysis/
+CA2/
 │
-├── Titanic_A2.ipynb
+├── Titanic_Statistical_AnalysisCA2.ipynb
 ├── README.md
 └── train.csv
 🎥 Presentation
 Video Link: (To be added)
 
 🔗 GitHub Repository
-Repository Link: (Add your repository link)
+Repository Link: https://github.com/Donnnaa/Statistical-Techniques-Assignments/tree/main/CA2
 
 📚 References
 Kaggle Titanic Dataset
