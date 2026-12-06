@@ -98,7 +98,7 @@ CA2/
 Video Link: (To be added)
 
 🔗 GitHub Repository
-Repository Link: (Add your repository link)
+Repository Link: https://github.com/Donnnaa/Statistical-Techniques-Assignments/tree/main/CA2
 
 📚 References
 Kaggle Titanic Dataset
